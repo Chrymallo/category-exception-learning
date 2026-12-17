@@ -1,0 +1,5 @@
+model,task_set,n_tasks,novel_regular_accuracy_pct,novel_exception_accuracy_pct
+Baseline,distance_balanced,100,80.75,28.70
+Hierarchical,distance_balanced,100,91.20,45.60
+SUSTAIN,distance_balanced,100,77.00,73.00
+Selective Memory,distance_balanced,100,89.25,67.00
